@@ -1,3 +1,11 @@
+# smokingMouse 1.13.3
+
+BUG FIXES
+
+* Added `SummarizedExperiment` to Suggests, since the vignette loads it. It
+used to be installed through `AnnotationHubData`, which is not available in
+Bioconductor devel, so the vignette failed to build without it.
+
 # smokingMouse 1.13.2
 
 BUG FIXES

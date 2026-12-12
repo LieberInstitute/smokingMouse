@@ -1,6 +1,6 @@
 Package: smokingMouse
 Title: Provides access to smokingMouse project data 
-Version: 1.13.2
+Version: 1.13.3
 Date: 2026-12-12
 Authors@R: 
     c(
@@ -21,6 +21,7 @@ Suggests:
     RefManageR,
     rmarkdown,
     sessioninfo,
+    SummarizedExperiment,
     testthat (>= 3.0.0)
 biocViews: ExperimentHub, ExpressionData, Mus_musculus_Data, RNASeqData
 Encoding: UTF-8
