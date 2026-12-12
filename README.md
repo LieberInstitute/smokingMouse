@@ -15,6 +15,7 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 status](http://www.bioconductor.org/shields/build/release/data-experiment/smokingMouse.svg)](https://bioconductor.org/checkResults/release/data-experiment-LATEST/smokingMouse)
 [![Bioc devel
 status](http://www.bioconductor.org/shields/build/devel/data-experiment/smokingMouse.svg)](https://bioconductor.org/checkResults/devel/data-experiment-LATEST/smokingMouse)
+[![R-universe checks](https://bioc.r-universe.dev/smokingMouse/badges/checks)](https://bioc.r-universe.dev/smokingMouse)
 [![Bioc downloads
 rank](https://bioconductor.org/shields/downloads/release/smokingMouse.svg)](http://bioconductor.org/packages/stats/bioc/smokingMouse/)
 [![Bioc
@@ -24,6 +25,7 @@ commit](https://bioconductor.org/shields/lastcommit/devel/data-experiment/smokin
 [![Bioc
 dependencies](https://bioconductor.org/shields/dependencies/release/smokingMouse.svg)](https://bioconductor.org/packages/release/bioc/html/smokingMouse.html#since)
 [![R-CMD-check-bioc](https://github.com/LieberInstitute/smokingMouse/actions/workflows/check-bioc.yml/badge.svg)](https://github.com/LieberInstitute/smokingMouse/actions/workflows/check-bioc.yml)
+[![r-universe](https://github.com/LieberInstitute/smokingMouse/actions/workflows/r-universe.yml/badge.svg)](https://github.com/LieberInstitute/smokingMouse/actions/workflows/r-universe.yml)
 
 <!-- badges: end -->
 
