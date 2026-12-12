@@ -1,3 +1,14 @@
+# smokingMouse 1.13.2
+
+BUG FIXES
+
+* The vignette and the metadata test no longer fail when the suggested
+packages `AnnotationHubData` and `ExperimentHubData` are not installed. These
+packages are currently not available in Bioconductor devel, which made the
+vignette fail to build in the GitHub Actions checks. The vignette now cites
+them only when they are installed, and the test is skipped without
+`AnnotationHubData`.
+
 # smokingMouse 1.13.1
 
 MINOR IMPROVEMENTS
