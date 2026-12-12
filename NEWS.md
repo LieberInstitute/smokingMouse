@@ -9,6 +9,8 @@ from `biocthis` version 1.25.24, keeping the lines specific to `smokingMouse`.
 `BiocCheck` steps that R-universe runs for Bioconductor packages. The `README`
 now has two R-universe badges: one for the Bioconductor R-universe checks at
 <https://bioc.r-universe.dev/smokingMouse> and one for the results of this workflow.
+* The `URL` field of `DESCRIPTION` and `_pkgdown.yml` now include the URL of
+the documentation website, as `pkgdown::check_pkgdown()` requires.
 
 # smokingMouse 0.99.0
 
