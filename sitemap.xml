@@ -1,14 +1,14 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
-<url><loc>/404.html</loc></url>
-<url><loc>/CODE_OF_CONDUCT.html</loc></url>
-<url><loc>/CONTRIBUTING.html</loc></url>
-<url><loc>/SUPPORT.html</loc></url>
-<url><loc>/articles/index.html</loc></url>
-<url><loc>/articles/smokingMouse.html</loc></url>
-<url><loc>/authors.html</loc></url>
-<url><loc>/index.html</loc></url>
-<url><loc>/news/index.html</loc></url>
-<url><loc>/reference/index.html</loc></url>
-<url><loc>/reference/smokingMouse-package.html</loc></url>
+<url><loc>https://research.libd.org/smokingMouse/404.html</loc></url>
+<url><loc>https://research.libd.org/smokingMouse/CODE_OF_CONDUCT.html</loc></url>
+<url><loc>https://research.libd.org/smokingMouse/CONTRIBUTING.html</loc></url>
+<url><loc>https://research.libd.org/smokingMouse/SUPPORT.html</loc></url>
+<url><loc>https://research.libd.org/smokingMouse/articles/index.html</loc></url>
+<url><loc>https://research.libd.org/smokingMouse/articles/smokingMouse.html</loc></url>
+<url><loc>https://research.libd.org/smokingMouse/authors.html</loc></url>
+<url><loc>https://research.libd.org/smokingMouse/index.html</loc></url>
+<url><loc>https://research.libd.org/smokingMouse/news/index.html</loc></url>
+<url><loc>https://research.libd.org/smokingMouse/reference/index.html</loc></url>
+<url><loc>https://research.libd.org/smokingMouse/reference/smokingMouse-package.html</loc></url>
 </urlset>
 
