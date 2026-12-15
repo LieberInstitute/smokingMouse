@@ -1,3 +1,10 @@
+# smokingMouse 1.13.4
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* Added Nicholas J. Eagles (@Nick-Eagles) as a contributor (`ctb`). Nick
+helps maintain `smokingMouse`.
+
 # smokingMouse 1.13.3
 
 BUG FIXES

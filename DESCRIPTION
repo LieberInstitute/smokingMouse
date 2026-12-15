@@ -1,11 +1,13 @@
 Package: smokingMouse
 Title: Provides access to smokingMouse project data 
-Version: 1.13.3
-Date: 2026-12-12
+Version: 1.13.4
+Date: 2026-12-15
 Authors@R: 
     c(
     person(given="Daianna", family="Gonzalez-Padilla", email="glezdaianna@gmail.com", role = c("aut", "cre"),
-           comment = c(ORCID = "0009-0005-8348-3195"))
+           comment = c(ORCID = "0009-0005-8348-3195")),
+    person("Nicholas", "Eagles", role = "ctb",
+    email = "nickeagles77@gmail.com", comment = c(ORCID = "0000-0002-9808-5254"))
     )
 Description: This is an ExperimentHub package that provides access to the data generated and analyzed in the [smoking-nicotine-mouse](https://github.com/LieberInstitute/smoking-nicotine-mouse/) LIBD project.
              The datasets contain the expression data of mouse genes, transcripts, exons, and exon-exon junctions across 208 samples from pup and adult mouse brain, and adult blood, that were exposed to nicotine, cigarette smoke, or controls.
@@ -26,8 +28,8 @@ Suggests:
 biocViews: ExperimentHub, ExpressionData, Mus_musculus_Data, RNASeqData
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.2.3
 Config/testthat/edition: 2
 URL: https://github.com/LieberInstitute/smokingMouse,
     https://research.libd.org/smokingMouse/
 VignetteBuilder: knitr
+Config/roxygen2/version: 8.1.2
