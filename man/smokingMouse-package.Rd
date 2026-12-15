@@ -2,12 +2,22 @@
 % Please edit documentation in R/smokingMouse-package.R
 \docType{package}
 \name{smokingMouse-package}
+\alias{smokingMouse}
 \alias{smokingMouse-package}
 \alias{smoking-nicotine-mouse}
 \title{Get access to the smoking-nicotine-mouse LIBD project data}
 \description{
 This is an ExperimentHub package that provides access to the data generated and analyzed in the \href{https://github.com/LieberInstitute/smoking-nicotine-mouse/}{smoking-nicotine-mouse} LIBD project.
 License: Artistic-2.0
+}
+\seealso{
+Useful links:
+\itemize{
+  \item \url{https://github.com/LieberInstitute/smokingMouse}
+  \item \url{https://research.libd.org/smokingMouse/}
+  \item Report bugs at \url{https://support.bioconductor.org/tag/smokingMouse}
+}
+
 }
 \author{
 Daianna Gonzalez-Padilla
